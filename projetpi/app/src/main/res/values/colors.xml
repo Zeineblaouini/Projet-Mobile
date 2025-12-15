@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="green"> #BDD7A5"</color>
+
+    <!-- Interface -->
+    <color name="green_dark">#2E7D32</color>
+    <color name="green_medium">#4CAF50</color>
+    <color name="green_light">#CDE7C9</color>
+    <color name="green_tag">#E4F4E1</color>
+
+    <!-- Text -->
+    <color name="text_title">#2E4A24</color>
+    <color name="text_gray">#6D6D6D</color>
+
+    <!-- Fond -->
+    <color name="bg_beige">#EFE8DA</color>
+</resources>
+
+
+
+
+
+

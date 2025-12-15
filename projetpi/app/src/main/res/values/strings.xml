@@ -1,0 +1,81 @@
+<resources>
+
+    <!-- APP -->
+    <string name="app_name">projetpi</string>
+    <string name="app_title">Agenda Éco-Campus</string>
+    <string name="event_feed">Fil d'actualité des Événements</string>
+    <string name="add_event">Ajouter un événement</string>
+    <string name="bt_menu">menu</string>
+
+
+
+    <!-- EVENT 1 -->
+    <string name="event1_title">Nettoyons notre campus</string>
+    <string name="event1_date">Mar. 15 Déc. | 14:00 - 16:00</string>
+    <string name="event1_location">: parking principal du campus</string>
+    <string name="event1_tag">Écologie</string>
+
+    <!-- EVENT 2 -->
+    <string name="event2_title">Semaine de la mobilité durable</string>
+    <string name="event2_date">Mer. 16 Déc. | 10:00 - 12:00</string>
+    <string name="event2_location">Amphithéatre et1</string>
+    <string name="event2_tag">Sensibilisation</string>
+
+    <!-- EVENT 3 -->
+    <string name="event3_title">Conférence Énergies Renouvelables</string>
+    <string name="event3_date">Jeu. 17 Déc. | 18:00 - 19:30</string>
+    <string name="event3_location">Amphithéatre Principal</string>
+    <string name="event3_tag">Formation</string>
+
+
+    <!-- EVENT 4 -->
+    <string name="event4_title">Repas Partagé Zéro Déchet</string>
+    <string name="event4_date">Ven. 18 Déc. | 13:00 - 14:00</string>
+    <string name="event4_location">cours</string>
+    <string name="event4_tag">Social</string>
+
+
+
+
+    <!-- LOGIN -->
+
+    <string name="title_hint">titre de lé événement</string>
+    <string name="location_hint">lieu de l'événement</string>
+    <string name="date">horaire de l'évenemnt</string>
+    <string name="description">description de l'événement </string>
+    <string name="btn_ajouter">Ajouter</string>
+    <string name="btn_annuler">Annuler</string>
+
+
+
+
+
+
+
+
+    <string name="image_event">Image de l\'événement de nettoyage du parc</string>
+    <string name="title_event">Nettoyons notre campus</string>
+    <string name="category_ecology">Écologie</string>
+    <string name="date_event">📅 Mar. 15 Déc· 2 heures</string>
+
+    <string name="description_event">
+        L’événement Nettoyons notre campus est une initiative écologique qui vise à rassembler les étudiants et le personnel
+        autour d’une action collective de nettoyage des espaces du campus. Cette activité permet de sensibiliser à la
+        protection de l’environnement tout en améliorant le cadre de vie universitaire.
+
+    </string>
+
+    <string name="impact">🌱 Impact écologique estimé : économie de 50 kg de déchets</string>
+    <string name="notify_me">M\'avertir des mises à jour et rappels</string>
+    <string name="capacity">👥 Capacité : 30 / 50 places occupées</string>
+    <string name="join_event">M\'inscrire à cet événement</string>
+    <string name="cancel_event">Annuler</string>
+
+
+
+
+
+
+
+
+</resources>
