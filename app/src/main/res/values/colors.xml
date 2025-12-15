@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_green">#E8F5E9</color>      <!-- vert clair, pour les fonds de carte/liste -->
+    <color name="dark_green">#1B5E20</color>   <!-- vert foncé, pour les barres et boutons principaux -->
+    <color name="medium_green">#BFF0C2</color> <!-- vert moyen, pour les accents et FAB -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="gray_text">#757575</color>
+</resources>
