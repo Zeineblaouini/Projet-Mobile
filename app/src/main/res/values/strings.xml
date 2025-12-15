@@ -1,0 +1,147 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name" translatable="false">ÉcoCampus</string>
+
+    <!-- Existing strings -->
+    <string name="log_f1msg">Bienvenue sur ESPRIT</string>
+    <string name="log_f2msg">Connectez-vous à votre compte</string>
+    <string name="log_username">Nom d\'utilisateur</string>
+    <string name="log_pwd">Mot de passe oublié ?</string>
+    <string name="log_cnx">Se connecter</string>
+    <string name="log_err_requis">Ce champ est requis</string>
+    <string name="log_err_cnx">Erreur sur l\'utilisateur ou mot de passe incorrect</string>
+    <string name="nom">Nom</string>
+    <string name="prenom">Prénom</string>
+    <string name="date_naissance">Date de naissance</string>
+    <string name="ville_naissance">Ville de naissance</string>
+    <string name="valider">Valider</string>
+
+    <!-- Common -->
+    <string name="btn_retour">Retour</string>
+    <string name="btn_annuler">Annuler</string>
+    <string name="btn_confirmer">Confirmer</string>
+    <string name="btn_enregistrer">Enregistrer</string>
+    <string name="btn_modifier">Modifier</string>
+    <string name="btn_supprimer">Supprimer</string>
+    <string name="btn_ajouter">Ajouter</string>
+    <string name="btn_fermer">Fermer</string>
+
+    <!-- Défis -->
+    <string name="defis_title">Défis Écologiques</string>
+    <string name="defis_actifs">Défis actifs : %1$d</string>
+    <string name="mes_points">Mes points : %1$d</string>
+    <string name="ma_participation">Ma participation : %1$d%%</string>
+    <string name="btn_participer">Participer</string>
+    <string name="btn_voir_details">Voir détails</string>
+    <string name="defi_nom">Nom du défi</string>
+    <string name="defi_description">Description</string>
+    <string name="defi_points">Points</string>
+    <string name="defi_date_debut">Date de début</string>
+    <string name="defi_date_fin">Date de fin</string>
+    <string name="defi_statut">Statut</string>
+    <string name="creer_defi">Créer un défi</string>
+    <string name="modifier_defi">Modifier le défi</string>
+
+    <!-- Covoiturage -->
+    <string name="covoiturage_title">Covoiturage Campus</string>
+    <string name="btn_proposer_trajet">Proposer un trajet</string>
+    <string name="btn_rejoindre">Rejoindre</string>
+    <string name="places_disponibles">%1$d places disponibles</string>
+    <string name="places_format">%1$d / %2$d places</string>
+    <string name="depart">Départ</string>
+    <string name="destination">Destination</string>
+    <string name="date">Date</string>
+    <string name="heure">Heure</string>
+    <string name="conducteur">Conducteur</string>
+    <string name="proposer_trajet">Proposer un trajet</string>
+    <string name="mes_trajets">Mes trajets</string>
+    <string name="trajets_disponibles">Trajets disponibles</string>
+
+    <!-- Événements -->
+    <string name="evenements_title">Événements Verts</string>
+    <string name="btn_inscrire">S\'inscrire</string>
+    <string name="participants">%1$d / %2$d participants</string>
+    <string name="evenement_titre">Titre de l\'événement</string>
+    <string name="evenement_description">Description</string>
+    <string name="evenement_lieu">Lieu</string>
+    <string name="evenement_capacite">Capacité maximale</string>
+    <string name="creer_evenement">Créer un événement</string>
+    <string name="modifier_evenement">Modifier l\'événement</string>
+    <string name="evenements_a_venir">À venir</string>
+    <string name="evenements_passes">Passés</string>
+
+    <!-- Consommations -->
+    <string name="consommations_title">Gestion Consommations</string>
+    <string name="nouvelle_saisie">Nouvelle saisie</string>
+    <string name="historique_recent">Historique récent</string>
+    <string name="type_consommation">Type de consommation</string>
+    <string name="quantite">Quantité</string>
+    <string name="unite">Unité</string>
+    <string name="batiment">Bâtiment</string>
+    <string name="type_electricite">Électricité</string>
+    <string name="type_eau">Eau</string>
+    <string name="type_papier">Papier</string>
+    <string name="type_chauffage">Chauffage</string>
+    <string name="unite_kwh">kWh</string>
+    <string name="unite_litres">litres</string>
+    <string name="unite_kg">kg</string>
+    <string name="unite_m3">m³</string>
+
+    <!-- Admin Dashboard -->
+    <string name="admin_title">Administration</string>
+    <string name="gestion">Gestion</string>
+    <string name="statistiques_globales">Statistiques globales</string>
+    <string name="btn_gerer_users">Gérer Utilisateurs</string>
+    <string name="btn_gerer_defis">Gérer Défis</string>
+    <string name="btn_gerer_evenements">Gérer Événements</string>
+    <string name="btn_voir_covoiturages">Voir Covoiturages</string>
+    <string name="btn_voir_consommations">Voir Consommations</string>
+    <string name="btn_statistiques">Statistiques Globales</string>
+    <string name="btn_rapports">Rapports détaillés</string>
+    <string name="btn_parametres">Paramètres système</string>
+    <string name="btn_deconnexion">Déconnexion</string>
+    <string name="total_utilisateurs">Utilisateurs</string>
+    <string name="total_defis">Défis actifs</string>
+    <string name="total_covoiturages">Covoiturages</string>
+    <string name="total_evenements">Événements</string>
+
+    <!-- Messages de succès -->
+    <string name="msg_succes_participation">Participation enregistrée !</string>
+    <string name="msg_succes_inscription">Inscription réussie !</string>
+    <string name="msg_succes_ajout">Ajout effectué avec succès</string>
+    <string name="msg_succes_modification">Modification effectuée avec succès</string>
+    <string name="msg_succes_suppression">Suppression effectuée avec succès</string>
+    <string name="msg_succes_enregistrement">Enregistrement effectué avec succès</string>
+
+    <!-- Messages d\'erreur -->
+    <string name="msg_erreur">Une erreur est survenue</string>
+    <string name="msg_erreur_champs">Veuillez remplir tous les champs</string>
+    <string name="msg_erreur_connexion">Erreur de connexion</string>
+    <string name="msg_places_completes">Plus de places disponibles</string>
+    <string name="msg_capacite_atteinte">Capacité maximale atteinte</string>
+    <string name="msg_deja_inscrit">Vous êtes déjà inscrit</string>
+
+    <!-- Messages d\'information -->
+    <string name="msg_chargement">Chargement en cours…</string>
+    <string name="msg_aucun_resultat">Aucun résultat trouvé</string>
+    <string name="msg_liste_vide">La liste est vide</string>
+    <string name="msg_confirmation_suppression">Voulez-vous vraiment supprimer cet élément ?</string>
+
+    <!-- Filtres -->
+    <string name="filtrer">Filtrer</string>
+    <string name="tous">Tous</string>
+    <string name="actif">Actif</string>
+    <string name="termine">Terminé</string>
+    <string name="annule">Annulé</string>
+
+    <!-- Rôles -->
+    <string name="role_etudiant">Étudiant</string>
+    <string name="role_enseignant">Enseignant</string>
+    <string name="role_agent">Agent Administratif</string>
+    <string name="role_admin">Administrateur</string>
+
+    <!-- Divers -->
+    <string name="bienvenue">Bienvenue %1$s !</string>
+    <string name="points_format">%1$d points</string>
+    <string name="date_format">%1$s à %2$s</string>
+</resources>

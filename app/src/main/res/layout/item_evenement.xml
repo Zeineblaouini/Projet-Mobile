@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginHorizontal="@dimen/margin_medium"
+    android:layout_marginVertical="@dimen/margin_small"
+    app:cardElevation="@dimen/elevation_medium"
+    app:cardCornerRadius="@dimen/corner_radius_large">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Banner Image (placeholder gradient) -->
+        <View
+            android:id="@+id/ivBanner"
+            android:layout_width="match_parent"
+            android:layout_height="180dp"
+            android:background="@color/primary_light"/>
+
+        <!-- Content -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="@dimen/padding_medium">
+
+            <!-- Titre -->
+            <TextView
+                android:id="@+id/tvTitre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Titre de l'événement"
+                android:textSize="@dimen/text_size_title"
+                android:textColor="@color/primary_dark"
+                android:textStyle="bold"/>
+
+            <!-- Date et Heure -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="@dimen/margin_small">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_size_small"
+                    android:layout_height="@dimen/icon_size_small"
+                    android:src="@android:drawable/ic_menu_my_calendar"
+                    app:tint="@color/primary_green"/>
+
+                <TextView
+                    android:id="@+id/tvDateHeure"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="15/12/2025 à 14:00"
+                    android:textSize="@dimen/text_size_normal"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginStart="@dimen/margin_small"/>
+
+            </LinearLayout>
+
+            <!-- Lieu -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="@dimen/margin_tiny">
+
+                <ImageView
+                    android:layout_width="@dimen/icon_size_small"
+                    android:layout_height="@dimen/icon_size_small"
+                    android:src="@android:drawable/ic_dialog_map"
+                    app:tint="@color/primary_green"/>
+
+                <TextView
+                    android:id="@+id/tvLieu"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Campus ESPRIT"
+                    android:textSize="@dimen/text_size_normal"
+                    android:textColor="@color/text_secondary"
+                    android:layout_marginStart="@dimen/margin_small"/>
+
+            </LinearLayout>
+
+            <!-- Description -->
+            <TextView
+                android:id="@+id/tvDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Description de l'événement..."
+                android:textSize="@dimen/text_size_normal"
+                android:textColor="@color/text_primary"
+                android:maxLines="3"
+                android:ellipsize="end"
+                android:layout_marginTop="@dimen/margin_medium"/>
+
+            <!-- Footer -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="@dimen/margin_medium">
+
+                <TextView
+                    android:id="@+id/tvParticipants"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="25 / 50 participants"
+                    android:textSize="@dimen/text_size_small"
+                    android:textColor="@color/text_secondary"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnInscrire"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_inscrire"
+                    android:textSize="@dimen/text_size_small"
+                    app:cornerRadius="@dimen/corner_radius_round"
+                    app:backgroundTint="@color/accent_orange"
+                    android:textColor="@color/text_white"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

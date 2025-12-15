@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:app="http://schemas.android.com/apk/res-auto"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:background="@drawable/dvp_durable">
+
+<!-- Conteneur des boutons -->
+    <LinearLayout
+        android:id="@+id/containerButtons"
+        android:layout_width="412dp"
+        android:layout_height="574dp"
+        android:gravity="center"
+        android:orientation="vertical"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.496">
+
+        <!-- Bouton 1 : Gérer les Défis -->
+
+        <!-- Bouton 2 : Trouver Covoiturage -->
+
+        <LinearLayout
+            android:layout_width="334dp"
+            android:layout_height="189dp"
+            android:layout_margin="12dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="337dp"
+                android:layout_height="98dp"
+                android:src="@drawable/image3" />
+
+            <Button
+                android:id="@+id/button1"
+                android:layout_width="236dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/beige"
+                android:text="Gérer les Défis"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+        <!-- Bouton 3 : Gérer les événements -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="175dp"
+            android:layout_margin="12dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="182dp"
+                android:layout_height="83dp"
+                android:src="@drawable/image1" />
+
+            <Button
+                android:id="@+id/button2"
+                android:layout_width="255dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/beige"
+
+                android:text="Trouver covoiturage"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="295dp"
+            android:layout_height="173dp"
+            android:layout_margin="12dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="383dp"
+                android:layout_height="101dp"
+                android:src="@drawable/image2" />
+
+            <Button
+                android:id="@+id/button3"
+                android:layout_width="266dp"
+                android:layout_height="wrap_content"
+
+                android:backgroundTint="@color/beige"
+                android:text="Gérer les événements"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+
+        </LinearLayout>
+
+        <!-- Bouton 4 : Gérer Consommations (Agent Administratif uniquement) -->
+        <LinearLayout
+            android:layout_width="295dp"
+            android:layout_height="173dp"
+            android:layout_margin="12dp"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:layout_width="150dp"
+                android:layout_height="80dp"
+                android:src="@drawable/image2" />
+
+            <Button
+                android:id="@+id/button4"
+                android:layout_width="266dp"
+                android:layout_height="wrap_content"
+                android:backgroundTint="@color/beige"
+                android:text="Gérer Consommations"
+                android:textColor="@color/black"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:visibility="gone" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>

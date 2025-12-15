@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs existantes -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="red">#9A1F31</color>
+    <color name="gray">#808080</color>
+    <color name="pink">#FFC0CB</color>
+    <color name="green">#2E5B2E</color>
+    <color name="beige">#D3CEB9</color>
+
+    <!-- Couleurs principales (thème éco) -->
+    <color name="primary_green">#4a7c2c</color>
+    <color name="primary_dark">#2d5016</color>
+    <color name="primary_light">#7ba85d</color>
+
+    <!-- Couleurs secondaires -->
+    <color name="accent_green">#8bc34a</color>
+    <color name="accent_green_light">#c5e1a5</color>
+    <color name="accent_orange">#ff9800</color>
+
+    <!-- Couleurs de fond -->
+    <color name="background_beige">#f5f3e8</color>
+    <color name="card_background">#ffffff</color>
+    <color name="surface_light">#fafaf8</color>
+
+    <!-- Couleurs de texte -->
+    <color name="text_primary">#2c3e50</color>
+    <color name="text_secondary">#7f8c8d</color>
+    <color name="text_white">#ffffff</color>
+    <color name="text_hint">#9db88d</color>
+
+    <!-- Couleurs d'état -->
+    <color name="success">#27ae60</color>
+    <color name="error">#e74c3c</color>
+    <color name="warning">#f39c12</color>
+    <color name="info">#3498db</color>
+
+    <!-- Couleurs de rôle -->
+    <color name="etudiant_color">#3498db</color>
+    <color name="enseignant_color">#9b59b6</color>
+    <color name="agent_color">#e67e22</color>
+    <color name="admin_color">#c0392b</color>
+
+    <!-- Couleurs supplémentaires -->
+    <color name="divider">#e0e0e0</color>
+    <color name="overlay_dark">#80000000</color>
+    <color name="transparent">#00000000</color>
+</resources>
